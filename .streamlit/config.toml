@@ -1,0 +1,17 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#07775A"
+backgroundColor = "#EEF3F1"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0E2A33"
+baseRadius = "small"
+
+[server]
+# Skips Streamlit's first-run email prompt; open http://localhost:8501 yourself.
+headless = true
+
+[browser]
+gatherUsageStats = false

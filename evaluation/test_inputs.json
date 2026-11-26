@@ -1,0 +1,66 @@
+[
+  {
+    "name": "EHR access control",
+    "description": "Software for EHR access control and audit logging",
+    "context": {},
+    "expected": ["V-Model", "Iterative Waterfall"]
+  },
+  {
+    "name": "Drug interaction",
+    "description": "Software for prescription and drug-interaction checking",
+    "context": {},
+    "expected": ["V-Model"]
+  },
+  {
+    "name": "Insurance claims",
+    "description": "Software for hospital insurance claim submission and tracking",
+    "context": {},
+    "expected": ["Iterative Waterfall", "Incremental / Iterative"]
+  },
+  {
+    "name": "OPD scheduling",
+    "description": "Software for outpatient appointment scheduling and doctor schedules",
+    "context": {},
+    "expected": ["Incremental / Iterative", "Agile"]
+  },
+  {
+    "name": "Telemedicine",
+    "description": "Software for telemedicine video consultation between doctors and patients",
+    "context": {},
+    "expected": ["Incremental / Iterative", "Spiral"]
+  },
+  {
+    "name": "Patient app",
+    "description": "Patient mobile app for viewing lab reports and booking appointments",
+    "context": {},
+    "expected": ["Agile"]
+  },
+  {
+    "name": "AI triage",
+    "description": "AI-assisted emergency triage tool that suggests patient priority (exploratory)",
+    "context": {},
+    "expected": ["Spiral"]
+  },
+  {
+    "name": "OPD scheduling, fixed context",
+    "description": "Software for outpatient appointment scheduling and doctor schedules",
+    "context": {
+      "requirement_stability": "Fixed and well understood",
+      "client_feedback": "Rarely available",
+      "timeline": "6-12 months",
+      "team_size": "Medium (4-8 people)"
+    },
+    "expected": ["Waterfall", "Iterative Waterfall"]
+  },
+  {
+    "name": "OPD scheduling, evolving context",
+    "description": "Software for outpatient appointment scheduling and doctor schedules",
+    "context": {
+      "requirement_stability": "Evolving, likely to change often",
+      "client_feedback": "Weekly or more often",
+      "timeline": "Under 3 months",
+      "team_size": "Small (1-3 people)"
+    },
+    "expected": ["Agile", "Incremental / Iterative"]
+  }
+]
